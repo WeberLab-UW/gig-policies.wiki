@@ -1,0 +1,10 @@
+Frameworks: 
+- Collier et. al. (2021). Disrupting Regulation, Regulating Disruption. https://www.cambridge.org/core/product/identifier/S1537592718001093/type/journal_article
+    - Table 1: Categorization of issues and groups
+    - Table 2: Making note of early attempts at regulation, features of current regulation, and Uber’s response
+    - [Table 4: Uber strategies]
+- Regulation type: https://goingdigital.oecd.org/toolkitnotes/regulating-platform-work-in-the-digital-age.pdf 
+
+We’ve also come across policy reports in our research that compare municipal and state-level regulations for platform companies in the US. While important, these reports primarily describe policies aimed at ridehail company operations (eg. licensing requirements, background checks for drivers). 
+- Washington State Joint Transportation Committee (2019). [Regulation of Transportation Network Companies: Policy Guide](https://leg.wa.gov/JTC/Documents/Final%20Studies/TNC_PolicyGuideFinal.pdf) 
+- San Francisco County Transportation Authority (2017). [The TNC Regulatory Landscape: An Overview of Current TNC Regulation in California and Across the Country](https://www.sfcta.org/sites/default/files/2019-03/TNC_regulatory_FINAL.pdf) (see Appendix 2: Expanded Comparison of TNC-Related Regulations Across Sister Cities by Guiding Principle)
