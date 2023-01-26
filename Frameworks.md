@@ -12,4 +12,6 @@ We’ve also come across policy reports in our research that compare municipal a
 
 Others to consider:
 - ANALYSIS: Six Degrees of Classification Could Upend Gig Work. (n.d.). Retrieved January 20, 2023, from https://www.bloomberglaw.com/product/tax/bloombergtaxnews/bloomberg-law-analysis/X1R6I1GO000000?bna_news_filter=bloomberg-law-analysis#jcite
-https://ij.org/wp-content/uploads/2018/10/Taxi-WhitePaper.pdf
+- https://ij.org/wp-content/uploads/2018/10/Taxi-WhitePaper.pdf
+- Tzur, A. (2019). Uber Über regulation? Regulatory change following the emergence of new technologies in the taxi market. Regulation & Governance, 13(3), 340–361. https://doi.org/10.1111/rego.12170
+    - ^ if we look at regulations for company operations
