@@ -15,4 +15,4 @@ Others to consider:
 - https://ij.org/wp-content/uploads/2018/10/Taxi-WhitePaper.pdf
 - Tzur, A. (2019). Uber Über regulation? Regulatory change following the emergence of new technologies in the taxi market. Regulation & Governance, 13(3), 340–361. https://doi.org/10.1111/rego.12170
     - ^ if we look at regulations for company operations
-- A solid policy brief example - see appendix for comparison points: https://www.law.berkeley.edu/wp-content/uploads/2021/02/Local-Surveillance-Ordinances-White-Paper.pdf
+- Another solid policy brief example - see appendix for comparison points: https://www.law.berkeley.edu/wp-content/uploads/2021/02/Local-Surveillance-Ordinances-White-Paper.pdf
