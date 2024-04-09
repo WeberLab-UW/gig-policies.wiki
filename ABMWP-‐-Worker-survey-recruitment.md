@@ -1,3 +1,9 @@
+
+#### Materials
+- [Script](https://docs.google.com/document/d/1W1CeFtGY4tQ4TBfth4vmyFziM0xkHnuDEbXmEyI2b24/edit)
+
+------
+
 | Group | Mod request | Post | 
 | ----- | ----------- | ---- | 
 | [/couriersofreddit](https://www.reddit.com/r/couriersofreddit/) | -- | 
