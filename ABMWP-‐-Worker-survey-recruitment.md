@@ -8,9 +8,11 @@
 | ----- | ----------- | ---- | 
 | [/couriersofreddit](https://www.reddit.com/r/couriersofreddit/) | -- | 
 | [/doordash](https://www.reddit.com/r/doordash/) | -- | -- |
-| [/doordash_drivers](https://www.reddit.com/r/doordash_drivers/new/) | --  | |
+| [/doordash_drivers](https://www.reddit.com/r/doordash_drivers/new/) | 04.10  | |
 | [/DoorDashProblems](https://www.reddit.com/r/DoorDashProblems/) | --  | |
-| [/InstacartShoppers](https://www.reddit.com/r/InstacartShoppers/) | -- | |
+| [/InstacartShoppers](https://www.reddit.com/r/InstacartShoppers/) | 04.10 | |
+| [r/GigWorkAdvocacyGroup] | 04.10 | | 
+| [r/WalmartSparkDrivers](https://www.reddit.com/r/WalmartSparkDrivers/) | | 
 | [/Instacart](https://www.reddit.com/r/instacart/) | -- | 
 | [/UberEatsDrivers](https://www.reddit.com/r/UberEatsDrivers/new/) | -- |
 | [/UberEATS](https://www.reddit.com/r/UberEATS/) * | | 
