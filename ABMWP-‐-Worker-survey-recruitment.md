@@ -6,7 +6,7 @@
 
 | Group | Mod request | Post | 
 | ----- | ----------- | ---- | 
-| [/couriersofreddit](https://www.reddit.com/r/couriersofreddit/) | -- | 
+| [/couriersofreddit](https://www.reddit.com/r/couriersofreddit/) | 04.10 | |  
 | [/doordash](https://www.reddit.com/r/doordash/) | 04.10 | -- |
 | [/doordash_drivers](https://www.reddit.com/r/doordash_drivers/new/) | 04.10  | |
 | [/DoorDashProblems](https://www.reddit.com/r/DoorDashProblems/) | --  | |
