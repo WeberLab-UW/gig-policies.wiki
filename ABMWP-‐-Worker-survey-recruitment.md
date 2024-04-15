@@ -6,19 +6,22 @@
 
 | Group | Mod request | Post | 
 | ----- | ----------- | ---- | 
-| [/couriersofreddit](https://www.reddit.com/r/couriersofreddit/) | 04.10 | |  
+| [/couriersofreddit](https://www.reddit.com/r/couriersofreddit/) | 04.10 | 04.15 |  
 | [/doordash](https://www.reddit.com/r/doordash/) | 04.10 | -- |
-| [/doordash_drivers](https://www.reddit.com/r/doordash_drivers/new/) | 04.10  | |
-| [/DoorDashProblems](https://www.reddit.com/r/DoorDashProblems/) | --  | |
-| [/InstacartShoppers](https://www.reddit.com/r/InstacartShoppers/) | 04.10 | |
+| [/doordash_drivers](https://www.reddit.com/r/doordash_drivers/new/) | 04.10  | (no permission) |
+| [/DoorDashProblems](https://www.reddit.com/r/DoorDashProblems/) | 04.15  | |
+| [/InstacartShoppers](https://www.reddit.com/r/InstacartShoppers/) | 04.10 | 04.15 |
 | [r/GigWorkAdvocacyGroup] | 04.10 | | 
 | [r/WalmartSparkDrivers](https://www.reddit.com/r/WalmartSparkDrivers/) | | 
 | [/Instacart](https://www.reddit.com/r/instacart/) | -- | 
 | [/UberEatsDrivers](https://www.reddit.com/r/UberEatsDrivers/new/) | -- |
 | [/UberEATS](https://www.reddit.com/r/UberEATS/) * | | 
 | [/AmazonFlexDrivers](https://www.reddit.com/r/AmazonFlexDrivers/) * |  | 
-| [/AmazonFlex](https://www.reddit.com/r/AmazonFlex/) | -- | 
-| | | 
+| [/AmazonFlex](https://www.reddit.com/r/AmazonFlex/) | -- | | 
+| [/r/Roadieapp](https://www.reddit.com/r/Roadieapp/) | 04.15 | 
+| [r/grubhubdrivers/](https://www.reddit.com/r/grubhubdrivers/) | 04.15 | | 
+| [r/postmates](https://www.reddit.com/r/postmates/)|  | 
+| [r/BiteSquad](https://www.reddit.com/r/BiteSquad/)| | 
 | Amazon Flex Seattle-Tacoma (2.4k) |  | 
 | Amazon Flex for Washingtonians (2k) |  | 
 | Amazon Flex Seattle Prime Now/Whole Foods/Instant Offers Drivers Forum (>300) |   | |
