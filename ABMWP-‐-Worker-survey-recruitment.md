@@ -15,7 +15,7 @@
 | [r/WalmartSparkDrivers](https://www.reddit.com/r/WalmartSparkDrivers/) | | 
 | [/Instacart](https://www.reddit.com/r/instacart/) | -- | 
 | [/UberEatsDrivers](https://www.reddit.com/r/UberEatsDrivers/new/) | -- |
-| [/UberEATS](https://www.reddit.com/r/UberEATS/) | | 
+| [/UberEATS](https://www.reddit.com/r/UberEATS/) | 04.15 | 
 | [/AmazonFlexDrivers](https://www.reddit.com/r/AmazonFlexDrivers/) * | 04.15 | 
 | [/AmazonFlex](https://www.reddit.com/r/AmazonFlex/) | -- | | 
 | [/r/Roadieapp](https://www.reddit.com/r/Roadieapp/) | 04.15 | 
