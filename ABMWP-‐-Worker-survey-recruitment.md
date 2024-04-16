@@ -14,7 +14,7 @@
 | [r/GigWorkAdvocacyGroup] | 04.10 | | 
 | [r/WalmartSparkDrivers](https://www.reddit.com/r/WalmartSparkDrivers/) | | 
 | [/Instacart](https://www.reddit.com/r/instacart/) | -- | 
-| [/UberEatsDrivers](https://www.reddit.com/r/UberEatsDrivers/new/) | 04.15 | | 
+| [/UberEatsDrivers](https://www.reddit.com/r/UberEatsDrivers/new/) | 04.15 | (denied) | 
 | [/UberEATS](https://www.reddit.com/r/UberEATS/) | 04.15 | (denied) | 
 | [/AmazonFlexDrivers](https://www.reddit.com/r/AmazonFlexDrivers/) * | 04.15 | 04.15 |
 | [/AmazonFlex](https://www.reddit.com/r/AmazonFlex/) | -- | | 
@@ -29,5 +29,5 @@
 | Seattle Area Food Delivery Drivers (UberEATS, Amazon, Postmates etc) (1.3k) |   | |
 | Seattle & Budget Sound Instacart Shoppers (2.4k) |  | |
 
- * (Seems to be created by company)
+ * (Possibly created by company)
 
