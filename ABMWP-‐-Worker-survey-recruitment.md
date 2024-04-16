@@ -8,7 +8,7 @@
 | ----- | ----------- | ---- | 
 | [/couriersofreddit](https://www.reddit.com/r/couriersofreddit/) | 04.10 | 04.15 |  
 | [/doordash](https://www.reddit.com/r/doordash/) | 04.10 | -- |
-| [/doordash_drivers](https://www.reddit.com/r/doordash_drivers/new/) | 04.10  | (no permission) |
+| [/doordash_drivers](https://www.reddit.com/r/doordash_drivers/new/) | 04.10  | (denied) |
 | [/DoorDashProblems](https://www.reddit.com/r/DoorDashProblems/) | 04.15  | |
 | [/InstacartShoppers](https://www.reddit.com/r/InstacartShoppers/) | 04.10 | 04.15 |
 | [r/GigWorkAdvocacyGroup] | 04.10 | | 
@@ -22,7 +22,7 @@
 | [r/grubhubdrivers/](https://www.reddit.com/r/grubhubdrivers/) | 04.15 | | 
 | [r/postmates](https://www.reddit.com/r/postmates/)|  | 
 | [r/BiteSquad](https://www.reddit.com/r/BiteSquad/)| 04.15 | 
-| [r/GoPuff]() | 04.15 | 
+| [r/GoPuff]( https://www.reddit.com/r/GoPuff/) | 04.15 | 
 | Amazon Flex Seattle-Tacoma (2.4k) |  | 
 | Amazon Flex for Washingtonians (2k) |  | 
 | Amazon Flex Seattle Prime Now/Whole Foods/Instant Offers Drivers Forum (>300) |   | |
