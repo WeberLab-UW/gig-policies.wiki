@@ -14,15 +14,15 @@
 | [r/GigWorkAdvocacyGroup] | 04.10 | | 
 | [r/WalmartSparkDrivers](https://www.reddit.com/r/WalmartSparkDrivers/) | | 
 | [/Instacart](https://www.reddit.com/r/instacart/) | -- | 
-| [/UberEatsDrivers](https://www.reddit.com/r/UberEatsDrivers/new/) | -- |
-| [/UberEATS](https://www.reddit.com/r/UberEATS/) | 04.15 | 
-| [/AmazonFlexDrivers](https://www.reddit.com/r/AmazonFlexDrivers/) * | 04.15 | 
+| [/UberEatsDrivers](https://www.reddit.com/r/UberEatsDrivers/new/) | 04.15 | | 
+| [/UberEATS](https://www.reddit.com/r/UberEATS/) | 04.15 | (denied) | 
+| [/AmazonFlexDrivers](https://www.reddit.com/r/AmazonFlexDrivers/) * | 04.15 | 04.15 |
 | [/AmazonFlex](https://www.reddit.com/r/AmazonFlex/) | -- | | 
 | [/r/Roadieapp](https://www.reddit.com/r/Roadieapp/) | 04.15 | 
 | [r/grubhubdrivers/](https://www.reddit.com/r/grubhubdrivers/) | 04.15 | | 
 | [r/postmates](https://www.reddit.com/r/postmates/)|  | 
 | [r/BiteSquad](https://www.reddit.com/r/BiteSquad/)| 04.15 | 
-| [r/GoPuff]( https://www.reddit.com/r/GoPuff/) | 04.15 | 
+| [r/GoPuff]( https://www.reddit.com/r/GoPuff/) | 04.15 | 04.15 | 
 | Amazon Flex Seattle-Tacoma (2.4k) |  | 
 | Amazon Flex for Washingtonians (2k) |  | 
 | Amazon Flex Seattle Prime Now/Whole Foods/Instant Offers Drivers Forum (>300) |   | |
