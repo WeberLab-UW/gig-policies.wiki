@@ -25,8 +25,8 @@
 | [r/GoPuff]( https://www.reddit.com/r/GoPuff/) | 04.15 | 04.15 | 
 | Amazon Flex Seattle-Tacoma (2.4k) |  | 
 | Amazon Flex for Washingtonians (2k) |  | 
-| Amazon Flex Seattle Prime Now/Whole Foods/Instant Offers Drivers Forum (>300) |   | |
-| Seattle Area Food Delivery Drivers (UberEATS, Amazon, Postmates etc) (1.3k) |   | |
+| [Food Delivery Drivers (greater Seattle area)](https://www.facebook.com/groups/412632337981466/members) (DD, GH, UE) **DRVERS ONLY**  (15)| 04.19 | |
+| [Amazon Flex Seattle Prime Now/Whole Foods/Instant Offers Drivers Forum](https://www.facebook.com/groups/645337482699327) (>300) |   | |
 | Seattle & Budget Sound Instacart Shoppers (2.4k) |  | |
 
  * (Possibly created by company)
